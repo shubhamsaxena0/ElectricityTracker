@@ -80,6 +80,24 @@ function setCurrentDate() {
         "readingDate"
     ).value =
         formatDate(today);
+	
+	// Sunrise/Sunset Time Display
+    const lat = 24.916355;
+    const lng = 79.581184;
+
+    const times = SunCalc.getTimes(new Date(), lat, lng);
+
+    const timeOptions = {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    };
+	
+	const sunriseEl = document.getElementById('sunriseTime');
+    const sunsetEl = document.getElementById('sunsetTime');
+    sunriseEl.textContent = times.sunrise.toLocaleTimeString('en-IN', timeOptions).toUpperCase();
+    sunsetEl.textContent = times.sunset.toLocaleTimeString('en-IN', timeOptions).toUpperCase();
 
 }
 

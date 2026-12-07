@@ -3,7 +3,9 @@
 
 <head>
 
-    <meta charset="UTF-8">
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/suncalc/1.9.0/suncalc.min.js"></script>
+    
+	<meta charset="UTF-8">
 
     <meta
         name="viewport"
@@ -69,8 +71,12 @@
 
         </a>
 
-
         <span class="navbar-text text-light">
+
+			<span class="me-3">
+                Sunrise: <span id="sunriseTime">--:--:-- AM</span> | 
+                Sunset: <span id="sunsetTime">--:--:-- PM</span>
+            </span>
 
             <i class="bi bi-calendar3"></i>
 
@@ -126,7 +132,6 @@
                             </small>
 
                         </div>
-
 
                         <div class="summary-icon solar-icon">
 
